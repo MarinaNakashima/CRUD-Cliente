@@ -1,0 +1,34 @@
+<h2 *ngIf="!isChange" mat-dialog-title>Cadastrar Cliente</h2>
+<h2 *ngIf="isChange" mat-dialog-title>Editar Cliente</h2>
+<mat-dialog-content>
+  <div>
+  <mat-form-field>
+    <mat-label>Nome</mat-label>
+    <input matInput [(ngModel)]="data.nome">
+  </mat-form-field>
+  </div>
+  <div>
+  <mat-form-field>
+    <mat-label>CPF</mat-label>
+    <input matInput [(ngModel)]="data.cpf">
+  </mat-form-field>
+  </div>
+  <div>
+  <mat-form-field>
+    <mat-label>E-mail</mat-label>
+    <input matInput [(ngModel)]="data.email">
+  </mat-form-field>
+  </div>
+  <div>
+  <mat-form-field>
+    <mat-label>Endereço</mat-label>
+    <input matInput [(ngModel)]="data.endereco">
+  </mat-form-field>
+  </div>
+</mat-dialog-content>
+<div class="divBtns">
+<mat-dialog-actions>
+  <button mat-button (click)="onCancelarClick()" class="btnCancelar">Cancelar</button>
+  <button mat-button [mat-dialog-close]="data" class="btnEnviar" cdkFocusInitial>Enviar</button>
+</mat-dialog-actions>
+</div>

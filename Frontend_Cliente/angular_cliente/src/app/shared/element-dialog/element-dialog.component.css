@@ -1,0 +1,15 @@
+.btnEnviar {
+    background-color: lightseagreen;
+    color: #fff !important;
+}
+
+.btnCancelar {
+    background-color: #3f51b5;
+    color: #fff !important;
+}
+
+.divBtns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

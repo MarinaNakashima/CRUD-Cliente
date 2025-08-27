@@ -1,0 +1,11 @@
+C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes.Domain\bin\Debug\net8.0\MN_Clientes_Domain.deps.json
+C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes.Domain\bin\Debug\net8.0\MN_Clientes_Domain.dll
+C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes.Domain\bin\Debug\net8.0\MN_Clientes_Domain.pdb
+C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes.Domain\obj\Debug\net8.0\MN_Clientes_Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes.Domain\obj\Debug\net8.0\MN_Clientes_Domain.AssemblyInfoInputs.cache
+C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes.Domain\obj\Debug\net8.0\MN_Clientes_Domain.AssemblyInfo.cs
+C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes.Domain\obj\Debug\net8.0\MN_Clientes_Domain.csproj.CoreCompileInputs.cache
+C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes.Domain\obj\Debug\net8.0\MN_Clientes_Domain.dll
+C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes.Domain\obj\Debug\net8.0\refint\MN_Clientes_Domain.dll
+C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes.Domain\obj\Debug\net8.0\MN_Clientes_Domain.pdb
+C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes.Domain\obj\Debug\net8.0\ref\MN_Clientes_Domain.dll

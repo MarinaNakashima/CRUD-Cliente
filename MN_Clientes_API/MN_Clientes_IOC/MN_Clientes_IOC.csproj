@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MN_Cliente.Application\MN_Clientes_Application.csproj" />
+    <ProjectReference Include="..\MN_Clientes.Domain\MN_Clientes_Domain.csproj" />
+    <ProjectReference Include="..\MN_Clientes_Infra\MN_Clientes_Infra.csproj" />
+  </ItemGroup>
+
+</Project>

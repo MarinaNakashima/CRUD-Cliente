@@ -1,0 +1,17 @@
+table {
+  width: 100%;
+}
+
+.container {
+    padding: 50px 80px;
+}
+
+.btnAdd {
+  background-color: lightseagreen;
+  color: #fff !important;
+  margin-bottom: 10px;
+}
+
+:host {
+    flex-grow: 1;
+}
