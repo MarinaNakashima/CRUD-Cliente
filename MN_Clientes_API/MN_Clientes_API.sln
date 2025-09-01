@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MN_Clientes_Infra", "MN_Cli
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MN_Clientes_IOC", "MN_Clientes_IOC\MN_Clientes_IOC.csproj", "{74BDF8EF-94DB-4CF3-B146-B0DEF364D666}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MN_Clientes_Tests", "MN_Clientes_APITests\MN_Clientes_Tests.csproj", "{827BE88F-F916-44E6-B6B7-5C1F2D41ADEB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +41,10 @@ Global
 		{74BDF8EF-94DB-4CF3-B146-B0DEF364D666}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{74BDF8EF-94DB-4CF3-B146-B0DEF364D666}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{74BDF8EF-94DB-4CF3-B146-B0DEF364D666}.Release|Any CPU.Build.0 = Release|Any CPU
+		{827BE88F-F916-44E6-B6B7-5C1F2D41ADEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{827BE88F-F916-44E6-B6B7-5C1F2D41ADEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{827BE88F-F916-44E6-B6B7-5C1F2D41ADEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{827BE88F-F916-44E6-B6B7-5C1F2D41ADEB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

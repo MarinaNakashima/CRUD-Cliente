@@ -140,7 +140,6 @@ C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clie
 C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes_API\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes_API\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes_API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes_API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes_API\obj\Debug\net8.0\MN_Clien.5F95FB60.Up2Date
 C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes_API\obj\Debug\net8.0\MN_Clientes_API.dll
 C:\Users\marin\OneDrive\Área de Trabalho\ProjetoCliente\MN_Clientes_API\MN_Clientes_API\obj\Debug\net8.0\refint\MN_Clientes_API.dll

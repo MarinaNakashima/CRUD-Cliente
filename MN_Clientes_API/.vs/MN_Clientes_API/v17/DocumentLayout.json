@@ -1,18 +1,38 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\marin\\OneDrive\\Documentos\\CRUD_Cliente\\MN_Clientes_API\\",
+  "WorkspaceRootPath": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{21895DF3-3798-4A78-9533-D2B3B0BC24C8}|MN_Clientes.Domain\\MN_Clientes_Domain.csproj|c:\\users\\marin\\onedrive\\documentos\\crud_cliente\\mn_clientes_api\\mn_clientes.domain\\dtos\\clientedtos\\atualizarclientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21895DF3-3798-4A78-9533-D2B3B0BC24C8}|MN_Clientes.Domain\\MN_Clientes_Domain.csproj|solutionrelative:mn_clientes.domain\\dtos\\clientedtos\\atualizarclientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{57D6A1D2-C24E-4EDC-9317-136370B5D1A2}|MN_Clientes_API\\MN_Clientes_API.csproj|c:\\users\\marin\\onedrive\\\u00E1rea de trabalho\\projetocliente\\mn_clientes_api\\mn_clientes_api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{57D6A1D2-C24E-4EDC-9317-136370B5D1A2}|MN_Clientes_API\\MN_Clientes_API.csproj|solutionrelative:mn_clientes_api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{57D6A1D2-C24E-4EDC-9317-136370B5D1A2}|MN_Clientes_API\\MN_Clientes_API.csproj|c:\\users\\marin\\onedrive\\documentos\\crud_cliente\\mn_clientes_api\\mn_clientes_api\\controller\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{57D6A1D2-C24E-4EDC-9317-136370B5D1A2}|MN_Clientes_API\\MN_Clientes_API.csproj|c:\\users\\marin\\onedrive\\\u00E1rea de trabalho\\projetocliente\\mn_clientes_api\\mn_clientes_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57D6A1D2-C24E-4EDC-9317-136370B5D1A2}|MN_Clientes_API\\MN_Clientes_API.csproj|solutionrelative:mn_clientes_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D6A1D2-C24E-4EDC-9317-136370B5D1A2}|MN_Clientes_API\\MN_Clientes_API.csproj|c:\\users\\marin\\onedrive\\\u00E1rea de trabalho\\projetocliente\\mn_clientes_api\\mn_clientes_api\\controller\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{57D6A1D2-C24E-4EDC-9317-136370B5D1A2}|MN_Clientes_API\\MN_Clientes_API.csproj|solutionrelative:mn_clientes_api\\controller\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5AB4C25-C117-4B7E-BDD6-2EEB668D4B55}|MN_Cliente.Application\\MN_Clientes_Application.csproj|c:\\users\\marin\\onedrive\\documentos\\crud_cliente\\mn_clientes_api\\mn_cliente.application\\cliente\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{827BE88F-F916-44E6-B6B7-5C1F2D41ADEB}|MN_Clientes_APITests\\MN_Clientes_Tests.csproj|c:\\users\\marin\\onedrive\\\u00E1rea de trabalho\\projetocliente\\mn_clientes_api\\mn_clientes_apitests\\testeintegracaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827BE88F-F916-44E6-B6B7-5C1F2D41ADEB}|MN_Clientes_APITests\\MN_Clientes_Tests.csproj|solutionrelative:mn_clientes_apitests\\testeintegracaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827BE88F-F916-44E6-B6B7-5C1F2D41ADEB}|MN_Clientes_APITests\\MN_Clientes_Tests.csproj|c:\\users\\marin\\onedrive\\\u00E1rea de trabalho\\projetocliente\\mn_clientes_api\\mn_clientes_apitests\\testeunidadecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827BE88F-F916-44E6-B6B7-5C1F2D41ADEB}|MN_Clientes_APITests\\MN_Clientes_Tests.csproj|solutionrelative:mn_clientes_apitests\\testeunidadecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CF5BE4-27CE-4584-8EF4-4DF54CC768F6}|MN_Clientes_Infra\\MN_Clientes_Infra.csproj|c:\\users\\marin\\onedrive\\\u00E1rea de trabalho\\projetocliente\\mn_clientes_api\\mn_clientes_infra\\data\\context\\clientecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CF5BE4-27CE-4584-8EF4-4DF54CC768F6}|MN_Clientes_Infra\\MN_Clientes_Infra.csproj|solutionrelative:mn_clientes_infra\\data\\context\\clientecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AB4C25-C117-4B7E-BDD6-2EEB668D4B55}|MN_Cliente.Application\\MN_Clientes_Application.csproj|c:\\users\\marin\\onedrive\\\u00E1rea de trabalho\\projetocliente\\mn_clientes_api\\mn_cliente.application\\cliente\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D5AB4C25-C117-4B7E-BDD6-2EEB668D4B55}|MN_Cliente.Application\\MN_Clientes_Application.csproj|solutionrelative:mn_cliente.application\\cliente\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21895DF3-3798-4A78-9533-D2B3B0BC24C8}|MN_Clientes.Domain\\MN_Clientes_Domain.csproj|c:\\users\\marin\\onedrive\\\u00E1rea de trabalho\\projetocliente\\mn_clientes_api\\mn_clientes.domain\\interfaces\\repository\\base\\iclientebaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21895DF3-3798-4A78-9533-D2B3B0BC24C8}|MN_Clientes.Domain\\MN_Clientes_Domain.csproj|solutionrelative:mn_clientes.domain\\interfaces\\repository\\base\\iclientebaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,39 +47,102 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ClienteController.cs",
-              "DocumentMoniker": "C:\\Users\\marin\\OneDrive\\Documentos\\CRUD_Cliente\\MN_Clientes_API\\MN_Clientes_API\\Controller\\ClienteController.cs",
-              "RelativeDocumentMoniker": "MN_Clientes_API\\Controller\\ClienteController.cs",
-              "ToolTip": "C:\\Users\\marin\\OneDrive\\Documentos\\CRUD_Cliente\\MN_Clientes_API\\MN_Clientes_API\\Controller\\ClienteController.cs",
-              "RelativeToolTip": "MN_Clientes_API\\Controller\\ClienteController.cs",
-              "ViewState": "AgIAAGwAAAAAAAAAAAAowG8AAAA4AAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_API\\Program.cs",
+              "RelativeDocumentMoniker": "MN_Clientes_API\\Program.cs",
+              "ToolTip": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_API\\Program.cs",
+              "RelativeToolTip": "MN_Clientes_API\\Program.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAiwE8AAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-26T23:29:03.466Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AtualizarClienteDto.cs",
-              "DocumentMoniker": "C:\\Users\\marin\\OneDrive\\Documentos\\CRUD_Cliente\\MN_Clientes_API\\MN_Clientes.Domain\\Dtos\\ClienteDtos\\AtualizarClienteDto.cs",
-              "RelativeDocumentMoniker": "MN_Clientes.Domain\\Dtos\\ClienteDtos\\AtualizarClienteDto.cs",
-              "ToolTip": "C:\\Users\\marin\\OneDrive\\Documentos\\CRUD_Cliente\\MN_Clientes_API\\MN_Clientes.Domain\\Dtos\\ClienteDtos\\AtualizarClienteDto.cs",
-              "RelativeToolTip": "MN_Clientes.Domain\\Dtos\\ClienteDtos\\AtualizarClienteDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-26T17:01:27.531Z",
+              "WhenOpened": "2025-09-01T00:35:29.451Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "MN_Clientes_API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_API\\appsettings.Development.json",
+              "RelativeToolTip": "MN_Clientes_API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-01T00:05:35.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "ClienteService.cs",
-              "DocumentMoniker": "C:\\Users\\marin\\OneDrive\\Documentos\\CRUD_Cliente\\MN_Clientes_API\\MN_Cliente.Application\\Cliente\\Services\\ClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Cliente.Application\\Cliente\\Services\\ClienteService.cs",
               "RelativeDocumentMoniker": "MN_Cliente.Application\\Cliente\\Services\\ClienteService.cs",
-              "ToolTip": "C:\\Users\\marin\\OneDrive\\Documentos\\CRUD_Cliente\\MN_Clientes_API\\MN_Cliente.Application\\Cliente\\Services\\ClienteService.cs",
+              "ToolTip": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Cliente.Application\\Cliente\\Services\\ClienteService.cs",
               "RelativeToolTip": "MN_Cliente.Application\\Cliente\\Services\\ClienteService.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAA1wE4AAAApAAAAAAAAAA==",
+              "ViewState": "AgIAADoAAAAAAAAAAAAMwE4AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-26T16:56:53.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_API\\Controller\\ClienteController.cs",
+              "RelativeDocumentMoniker": "MN_Clientes_API\\Controller\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_API\\Controller\\ClienteController.cs",
+              "RelativeToolTip": "MN_Clientes_API\\Controller\\ClienteController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T23:29:03.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TesteIntegracaoController.cs",
+              "DocumentMoniker": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_APITests\\TesteIntegracaoController.cs",
+              "RelativeDocumentMoniker": "MN_Clientes_APITests\\TesteIntegracaoController.cs",
+              "ToolTip": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_APITests\\TesteIntegracaoController.cs",
+              "RelativeToolTip": "MN_Clientes_APITests\\TesteIntegracaoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:35:38.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TesteUnidadeController.cs",
+              "DocumentMoniker": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_APITests\\TesteUnidadeController.cs",
+              "RelativeDocumentMoniker": "MN_Clientes_APITests\\TesteUnidadeController.cs",
+              "ToolTip": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_APITests\\TesteUnidadeController.cs",
+              "RelativeToolTip": "MN_Clientes_APITests\\TesteUnidadeController.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAowAMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:43:38.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClienteContext.cs",
+              "DocumentMoniker": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_Infra\\Data\\Context\\ClienteContext.cs",
+              "RelativeDocumentMoniker": "MN_Clientes_Infra\\Data\\Context\\ClienteContext.cs",
+              "ToolTip": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_Infra\\Data\\Context\\ClienteContext.cs",
+              "RelativeToolTip": "MN_Clientes_Infra\\Data\\Context\\ClienteContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:26:33.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IClienteBaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes.Domain\\Interfaces\\Repository\\Base\\IClienteBaseRepository.cs",
+              "RelativeDocumentMoniker": "MN_Clientes.Domain\\Interfaces\\Repository\\Base\\IClienteBaseRepository.cs",
+              "ToolTip": "C:\\Users\\marin\\OneDrive\\\u00C1rea de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes.Domain\\Interfaces\\Repository\\Base\\IClienteBaseRepository.cs",
+              "RelativeToolTip": "MN_Clientes.Domain\\Interfaces\\Repository\\Base\\IClienteBaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:26:08.483Z"
             }
           ]
         }

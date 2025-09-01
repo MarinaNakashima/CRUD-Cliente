@@ -1,0 +1,7 @@
+{
+  "MN_Clientes_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\marin\\OneDrive\\Área de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_API",
+  "MN_Clientes_Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\marin\\OneDrive\\Área de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Cliente.Application",
+  "MN_Clientes_Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\marin\\OneDrive\\Área de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes.Domain",
+  "MN_Clientes_Infra, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\marin\\OneDrive\\Área de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_Infra",
+  "MN_Clientes_IOC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\marin\\OneDrive\\Área de Trabalho\\ProjetoCliente\\MN_Clientes_API\\MN_Clientes_IOC"
+}
